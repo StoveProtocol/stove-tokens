@@ -1,9 +1,9 @@
 {
   "name": "Stove Tokenized Stocks List",
-  "timestamp": "2026-11-24T02:33:06.960Z",
+  "timestamp": "2026-12-24T06:53:49.257Z",
   "version": {
     "major": 2,
-    "minor": 1,
+    "minor": 2,
     "patch": 0
   },
   "logoURI": "https://cdn.habittrade.com/icons/tokens/logo.png",
@@ -1116,6 +1116,17 @@
     },
     {
       "chainId": 56,
+      "address": "0x12825882754ef0c040cf14c7c722afe47efe8a93",
+      "symbol": "BNCs",
+      "name": "BNB Standard Corporation (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/BNCs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 56,
       "address": "0x851dd418980af0e0dde4521d551a98e124ff67bf",
       "symbol": "BNDs",
       "name": "Vanguard Total Bond Market ETF (Stove Tokenized Stocks)",
@@ -1792,6 +1803,17 @@
       "name": "Columbia Banking System (Stove Tokenized Stocks)",
       "decimals": 18,
       "logoURI": "https://cdn.habittrade.com/icons/tokens/COLBs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 56,
+      "address": "0x6e5a632365d776eb26e740ed1bbcb8d096fb25f5",
+      "symbol": "COMPs",
+      "name": "Compass (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/COMPs.png",
       "tags": [
         "stove"
       ]
@@ -8464,6 +8486,17 @@
     },
     {
       "chainId": 56,
+      "address": "0xd9081d857c00b7ecaf02f4ac83957db37d8a376e",
+      "symbol": "TENCENTs",
+      "name": "TENCENT (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/TENCENTs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 56,
       "address": "0x746bd9269dd013d81614948c5bfa8ea9c74aa5db",
       "symbol": "TERs",
       "name": "Teradyne (Stove Tokenized Stocks)",
@@ -9844,6 +9877,17 @@
       "name": "State Street SPDR S&P Homebuilders ETF (Stove Tokenized Stocks)",
       "decimals": 18,
       "logoURI": "https://cdn.habittrade.com/icons/tokens/XHBs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 56,
+      "address": "0xe48f337e0e51c8f93e65abb7e9dffef7dff03ace",
+      "symbol": "XIAOMIs",
+      "name": "XIAOMI-W (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/XIAOMIs.png",
       "tags": [
         "stove"
       ]
@@ -11280,6 +11324,17 @@
     },
     {
       "chainId": 1672,
+      "address": "0x295d510470f804498fbb6724e46e4656c1f2d235",
+      "symbol": "BNCs",
+      "name": "BNB Standard Corporation (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/BNCs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 1672,
       "address": "0xe5f0ba0a4224d705ed981d0bc543ed3095be396a",
       "symbol": "BNDs",
       "name": "Vanguard Total Bond Market ETF (Stove Tokenized Stocks)",
@@ -11956,6 +12011,17 @@
       "name": "Columbia Banking System (Stove Tokenized Stocks)",
       "decimals": 18,
       "logoURI": "https://cdn.habittrade.com/icons/tokens/COLBs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 1672,
+      "address": "0xda9d8748132d61bf54343a951b65b0212ea0da5c",
+      "symbol": "COMPs",
+      "name": "Compass (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/COMPs.png",
       "tags": [
         "stove"
       ]
@@ -21444,6 +21510,17 @@
     },
     {
       "chainId": 42161,
+      "address": "0x177f82d25a7acc655b1a71d0d18581a5a613835b",
+      "symbol": "BNCs",
+      "name": "BNB Standard Corporation (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/BNCs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 42161,
       "address": "0x0e110a339fefcebaf221c05b7e34d18c91780b09",
       "symbol": "BNDs",
       "name": "Vanguard Total Bond Market ETF (Stove Tokenized Stocks)",
@@ -22120,6 +22197,17 @@
       "name": "Columbia Banking System (Stove Tokenized Stocks)",
       "decimals": 18,
       "logoURI": "https://cdn.habittrade.com/icons/tokens/COLBs.png",
+      "tags": [
+        "stove"
+      ]
+    },
+    {
+      "chainId": 42161,
+      "address": "0xe94a6b141096ea99257bacd6c073a10846c2d15c",
+      "symbol": "COMPs",
+      "name": "Compass (Stove Tokenized Stocks)",
+      "decimals": 18,
+      "logoURI": "https://cdn.habittrade.com/icons/tokens/COMPs.png",
       "tags": [
         "stove"
       ]
